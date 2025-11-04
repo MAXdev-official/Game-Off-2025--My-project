@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://bls2nwi65cm7k"]
+
+[ext_resource type="Texture2D" uid="uid://bqowgnckcg36" path="res://Copilot_20251103_174412.png" id="1_0e48y"]
+[ext_resource type="Script" uid="uid://kl08of0sfjs8" path="res://copilot_20251103174412.gd" id="2_epypp"]
+[ext_resource type="Texture2D" uid="uid://cuyxu55cp2ivi" path="res://solid-background-bold-azure-color-84jyq7yuht8020sz.jpg" id="3_epypp"]
+[ext_resource type="Script" uid="uid://daq53ix1x0p0r" path="res://polygon_2d.gd" id="4_0hol4"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Boat" type="Node2D" parent="."]
+
+[node name="Copilot20251103174412" type="Sprite2D" parent="Boat"]
+position = Vector2(566, 461)
+scale = Vector2(0.5800781, 0.4423828)
+texture = ExtResource("1_0e48y")
+script = ExtResource("2_epypp")
+
+[node name="Background" type="Sprite2D" parent="."]
+z_index = -9
+position = Vector2(620.5, 340)
+scale = Vector2(0.70885414, 0.6296296)
+texture = ExtResource("3_epypp")
+
+[node name="Waves" type="Node2D" parent="."]
+
+[node name="Polygon2D" type="Polygon2D" parent="Waves"]
+position = Vector2(7, 525)
+texture_offset = Vector2(0, 10)
+texture_scale = Vector2(5, 2)
+polygon = PackedVector2Array(-356, -15.333328, -185.33331, -12.666664, -202.66666, -78, -340, -63.333332)
+uv = PackedVector2Array(-356, -15.333328, -185.33331, -12.666664, -202.66666, -78, -340, -63.333332)
+script = ExtResource("4_0hol4")
